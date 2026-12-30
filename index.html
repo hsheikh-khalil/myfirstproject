@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <header>
+        <h1>Real Madrid FC:</h1>
+    </header>
+    <main>
+        <h2>What is Real Madrid FC?</h2>
+        <p>Real Madrid FC is one of the most iconic soccer teams in the world. The team is based in Madrid, Spain. The team is currently playing in the following leagues:</p>
+        <ul>
+            <li>La Liga - Their domestic league.</li>
+            <li>UEFA Champions League - European club competition.</li>
+            <li>Copa del Rey - Domestic knockout competition.</li>
+            <li>Supercopa de Espana - Domestic knockout competition.</li>
+        </ul>
+        <h2>Quick Facts:</h2>
+        <ul>
+            <li>The club currently has 15 UEFA Champions League titles, making them the most decorated club in Champions League history. Real Madrid also have 36 La Liga titles, the highest amount in Spanish soccer history.</li>
+            <li>In 2000, the club was namd the Best Club of the 20th Century by FIFA.</li>
+            <li>The club has had an incredible roster of stars who have or are currently playing for them. To list a few:</li>
+                <ul>
+                    <li>Cristiano Ronaldo: The most amount of goals scored in a European Cup</li>
+                    <li>Karim Benzema: Named in La Liga's Team of the Season lineup for 5 consecutive seasons.</li>
+                    <li>Raul Gonzalez: Holds the record for the most amount of match appearances in Real Madrid history and captain of the Galácticos, one of the most notable Real Madrid eras.</li>
+                    <li>Luka Modric: The most decorated player in Real Madrid history with 28 trophies won in 13 seasons.</li>
+                    <li>Iker Casillas: Spent 25 years at the club and named the IFFHS World's Best Goalkeeper for 5 straight years.</li>
+                </ul>
+        </ul>
+        <h2>Iconic Moments</h2>
+        <ul>
+             <li> <a href="https://youtu.be/4TuggkDPw6A?si=SNo23JDKaPURX3cm">2002: Zinedine Zadine's UCL Final goal vs Bayer Leverkusen</a></li>
+              <li> <a href="https://youtu.be/yWVrolNQ4RU?si=8Ao_lO2v7y0wtdS3">2014: Gareth Bale's CDR Final goal vs Barcaelona</a></li>
+            <li> <a href="https://youtu.be/4hzTT8w8z-U?si=n4H2THjDxwI58sHV">2014: The road to winning La Decima</a></li>
+            <li> <a href="https://youtu.be/4qPQaBW8nn0?si=digwRazKu8JVMec5">2016-2018: Three Peat</a></li>
+            <li> <a href="https://youtu.be/S_4ZlWH3nfQ?si=W8bAfuZQYvP0n51B">2022: The road to winning La Decimocuarta (Remontada)</a></li>
+        </ul>
+        <h2>Gallery</h2>
+        <img src="images/2014uclfinal.jpg" width="25.1%" alt="2014 Real Madrid team celebrating La Decima, the club's 10th Champions Leauge trophy.">
+         <img src="images/stadium-unsplash.jpg" width="22.4%" alt="Santiago Bernabeu, Real Madrid's Stadium.">
+         <img src="images/realmadridtrophycase.jpg" width="11.3%" alt="Real Madrid League Trophy Case.">
+    </main>
+    <a href="#top" class="back-to-top" aria-label="Back to top">Back to top</a>
+    <footer>
+        <p>The F in Real Madrid FC stands for FAMILY</p>
+    </footer>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+</html>
